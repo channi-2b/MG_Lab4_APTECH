@@ -1,0 +1,16 @@
+* {
+    font-family: Helvetica, sans-serif;
+    width: 800px;
+    align-content: center;
+}
+
+h1 {
+    text-align: center;
+    color: navy;
+}
+
+hr {
+    color: navy;
+}
+
+
